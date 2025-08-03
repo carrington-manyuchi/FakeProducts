@@ -7,6 +7,10 @@
 
 import Foundation
 
+struct Products: Codable {
+    let data: [Product]
+}
+
 struct Product: Codable, Identifiable {
     let id: Int
     let title: String

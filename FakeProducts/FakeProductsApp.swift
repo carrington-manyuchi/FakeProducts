@@ -11,7 +11,7 @@ import SwiftUI
 struct FakeProductsApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            ProductsView()
         }
     }
 }
